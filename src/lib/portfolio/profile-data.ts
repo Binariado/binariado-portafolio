@@ -13,6 +13,15 @@ export interface ProfileData {
     en: string;
     es: string;
   };
+  experience: {
+    totalYears: string;
+    leadershipYears: {
+      value: number;
+      qualifier: 'approximately';
+    };
+    areas: string[];
+  };
+  currentWork: CurrentWork;
   coreStack: string[];
   projects: Project[];
   socialLinks: {
@@ -21,6 +30,15 @@ export interface ProfileData {
     email: string;
     resume: string;
   };
+}
+
+export interface CurrentWork {
+  focus: {
+    en: string;
+    es: string;
+  };
+  activeProjectIds: string[];
+  lastUpdated: string;
 }
 
 export interface Project {
@@ -48,6 +66,22 @@ export const profileData: ProfileData = {
   shortBio: {
     en: 'Software developer with 7+ years of experience, specialized in backend, platforms, software architecture, microservices, and AI integration. 3+ years leading technical teams and coordinating development processes from planning to delivery.',
     es: 'Desarrollador de software con más de 7 años de experiencia, especializado en backend, plataformas, arquitectura de software, microservicios e integración de inteligencia artificial. Tengo aproximadamente 3 años de experiencia liderando equipos técnicos y coordinando procesos de desarrollo desde la planificación hasta la entrega.',
+  },
+  experience: {
+    totalYears: '7+',
+    leadershipYears: {
+      value: 3,
+      qualifier: 'approximately' as const,
+    },
+    areas: ['backend', 'platform', 'ai'],
+  },
+  currentWork: {
+    focus: {
+      es: 'Actualmente Brayan está desarrollando EKKLO, Quillora Suite y Pet Crush, tres proyectos enfocados en plataformas digitales, colaboración, gestión e integración tecnológica.',
+      en: 'Brayan is currently developing EKKLO, Quillora Suite, and Pet Crush, three projects focused on digital platforms, collaboration, management, and technology integration.',
+    },
+    activeProjectIds: ['ekklo', 'quillora-suite', 'pet-crush'],
+    lastUpdated: '2026-07-27',
   },
   coreStack: [
     'TypeScript',
