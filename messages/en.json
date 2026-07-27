@@ -1,0 +1,50 @@
+{
+  "status": {
+    "online": "agent online",
+    "offline": "agent offline",
+    "processing": "processing request",
+    "retrieving": "retrieving context",
+    "generating": "generating response",
+    "error": "request failed"
+  },
+  "sidebar": {
+    "status": "STATUS",
+    "location": "LOCATION",
+    "coreStack": "CORE STACK",
+    "commands": "COMMANDS"
+  },
+  "initial": {
+    "booting": "> booting personal agent...",
+    "loading": "> loading professional context...",
+    "loaded": "> context loaded successfully",
+    "experience": "7+ years building software",
+    "leadership": "3+ years leading technical teams",
+    "selectedProjects": "Selected projects:",
+    "hint": "Ask me about my experience, projects or technical background.\nType /help to see available commands."
+  },
+  "chat": {
+    "placeholder": "Ask about my experience or type /help",
+    "visitor": "visitor",
+    "agent": "brayan-agent",
+    "system": "system",
+    "error": "Unable to reach the agent provider. Try again or use a local command.",
+    "retry": "> retry"
+  },
+  "commands": {
+    "help": {
+      "description": "Shows all available commands",
+      "response": "Available commands:\n/about - Professional summary\n/experience - Experience overview\n/projects - Featured projects\n/skills - Technical skills\n/stack - Core technologies\n/leadership - Leadership experience\n/contact - Contact information\n/github - GitHub profile link\n/linkedin - LinkedIn profile link\n/language [en|es] - Change interface language\n/clear - Clear terminal history\n/help - Show this message"
+    },
+    "about": "about",
+    "experience": "experience",
+    "projects": "projects",
+    "skills": "skills",
+    "stack": "stack",
+    "leadership": "leadership",
+    "contact": "contact",
+    "github": "github",
+    "linkedin": "linkedin",
+    "clear": "clear",
+    "language": "language"
+  }
+}
